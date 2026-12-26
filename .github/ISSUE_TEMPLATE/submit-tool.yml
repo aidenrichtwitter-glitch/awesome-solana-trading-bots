@@ -1,0 +1,97 @@
+name: Submit a Solana Trading Tool / MCP Server
+description: Propose a Solana trading tool, bot, simulator, MCP server, SDK, or infrastructure project for this list.
+title: "Submit: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing. A workflow validates the submission and opens a pull request when the issue has the `submission` label.
+        Use one factual sentence for the description, with no performance, profit, APY, audit, or partnership claims.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+      placeholder: Example Bot
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Canonical HTTPS URL of the project site, repository, or package page.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - dexs-aggregators-perps
+        - grid-dca-bots
+        - paper-trading-simulators
+        - volume-market-making-execution
+        - ai-agents-mcp
+        - sdks
+        - key-management-signers
+        - rpc-data-analytics
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One factual sentence (10-300 characters).
+    validations:
+      required: true
+  - type: dropdown
+    id: open_source
+    attributes:
+      label: Open source
+      options:
+        - "Yes"
+        - "No"
+        - "Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: non_custodial
+    attributes:
+      label: Non-custodial
+      description: Do users keep control of their private keys?
+      options:
+        - "Yes"
+        - "No"
+        - "Unknown or not applicable"
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Comma-separated, lowercase, e.g. grid-bot, solana
+      placeholder: grid-bot, solana
+    validations:
+      required: true
+  - type: input
+    id: mcp_endpoint
+    attributes:
+      label: MCP endpoint (optional)
+      placeholder: https://example.com/mcp
+    validations:
+      required: false
+  - type: input
+    id: npm
+    attributes:
+      label: npm package (optional)
+      placeholder: example-mcp
+    validations:
+      required: false
+  - type: input
+    id: pypi
+    attributes:
+      label: PyPI package (optional)
+      placeholder: example-sdk
+    validations:
+      required: false

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots/blob/main/schema/entry.schema.json",
+  "title": "Awesome Solana Trading Bots catalog entry",
+  "description": "One entry in catalog.json. catalog.json is the source of truth; README.md and llms.txt are generated from it by scripts/build-readme.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "url",
+    "category",
+    "description",
+    "open_source",
+    "non_custodial",
+    "tags"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 80,
+      "description": "Unique kebab-case identifier."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "description": "Canonical HTTPS URL of the project."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "dexs-aggregators-perps",
+        "grid-dca-bots",
+        "paper-trading-simulators",
+        "volume-market-making-execution",
+        "ai-agents-mcp",
+        "sdks",
+        "key-management-signers",
+        "rpc-data-analytics"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300,
+      "description": "One factual sentence. No performance, profit, APY, audit or partnership claims."
+    },
+    "open_source": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "true if source code is publicly available, false if not, null if unknown."
+    },
+    "non_custodial": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "true if users keep control of their keys, false if custodial, null if not applicable or unknown."
+    },
+    "mcp_endpoint": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "npm": {
+      "type": "string",
+      "pattern": "^(?:@[a-z0-9-~][a-z0-9-._~]*/)?[a-z0-9-~][a-z0-9-._~]*$"
+    },
+    "pypi": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true
+    }
+  }
+}

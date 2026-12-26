@@ -1,0 +1,862 @@
+{
+  "name": "awesome-solana-trading-bots",
+  "description": "Curated list of Solana trading bots, grid & DCA engines, paper trading & perps simulators, MCP servers, SDKs, and non-custodial execution tooling.",
+  "homepage": "https://docs.opengrid.us/",
+  "categories": [
+    {
+      "id": "dexs-aggregators-perps",
+      "title": "DEXs, Aggregators & Perps Venues"
+    },
+    {
+      "id": "grid-dca-bots",
+      "title": "Automated Grid & DCA Trading Bots"
+    },
+    {
+      "id": "paper-trading-simulators",
+      "title": "Paper Trading & Perps Simulators"
+    },
+    {
+      "id": "volume-market-making-execution",
+      "title": "Volume, Market Making & Execution Tooling"
+    },
+    {
+      "id": "ai-agents-mcp",
+      "title": "AI Agents & MCP Trading Servers"
+    },
+    {
+      "id": "sdks",
+      "title": "Python & TypeScript SDKs"
+    },
+    {
+      "id": "key-management-signers",
+      "title": "Non-Custodial Key Management & Policy Signers"
+    },
+    {
+      "id": "rpc-data-analytics",
+      "title": "RPCs, Data Feeds & Analytics"
+    }
+  ],
+  "entries": [
+    {
+      "id": "3commas",
+      "name": "3Commas",
+      "url": "https://3commas.io",
+      "category": "grid-dca-bots",
+      "description": "Hosted crypto trading bot platform with grid, DCA and signal bots connected via exchange API keys.",
+      "open_source": false,
+      "non_custodial": false,
+      "tags": [
+        "grid-bot",
+        "dca",
+        "hosted"
+      ]
+    },
+    {
+      "id": "solana-kit",
+      "name": "@solana/kit",
+      "url": "https://github.com/anza-xyz/kit",
+      "category": "sdks",
+      "description": "Modern, tree-shakeable Solana JavaScript SDK from Anza.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "typescript"
+      ]
+    },
+    {
+      "id": "solana-web3-js",
+      "name": "@solana/web3.js",
+      "url": "https://github.com/solana-foundation/solana-web3.js",
+      "category": "sdks",
+      "description": "Solana JavaScript/TypeScript SDK for RPC calls, transactions and accounts.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "typescript"
+      ]
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "url": "https://github.com/coral-xyz/anchor",
+      "category": "sdks",
+      "description": "Framework for writing and testing Solana programs, with generated TypeScript clients.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "framework",
+        "rust"
+      ]
+    },
+    {
+      "id": "anchorpy",
+      "name": "AnchorPy",
+      "url": "https://github.com/kevinheavey/anchorpy",
+      "category": "sdks",
+      "description": "Python client for Anchor programs on Solana.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "python",
+        "anchor"
+      ]
+    },
+    {
+      "id": "birdeye",
+      "name": "Birdeye",
+      "url": "https://birdeye.so",
+      "category": "rpc-data-analytics",
+      "description": "Solana token charts, prices and market data, with a data API.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "analytics",
+        "market-data"
+      ]
+    },
+    {
+      "id": "bitsgap",
+      "name": "Bitsgap",
+      "url": "https://www.bitsgap.com",
+      "category": "grid-dca-bots",
+      "description": "Hosted platform for grid and DCA bots across multiple centralized exchanges.",
+      "open_source": false,
+      "non_custodial": false,
+      "tags": [
+        "grid-bot",
+        "dca",
+        "hosted"
+      ]
+    },
+    {
+      "id": "ccxt",
+      "name": "CCXT",
+      "url": "https://github.com/ccxt/ccxt",
+      "category": "sdks",
+      "description": "Unified trading API library for many crypto exchanges in JavaScript, Python and other languages.",
+      "open_source": true,
+      "non_custodial": null,
+      "tags": [
+        "sdk",
+        "exchange-api"
+      ]
+    },
+    {
+      "id": "coinbase-agentkit",
+      "name": "Coinbase AgentKit",
+      "url": "https://github.com/coinbase/agentkit",
+      "category": "ai-agents-mcp",
+      "description": "Framework for giving AI agents crypto wallets and on-chain actions.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "ai-agents",
+        "wallets"
+      ]
+    },
+    {
+      "id": "cryptohopper",
+      "name": "Cryptohopper",
+      "url": "https://cryptohopper.com",
+      "category": "grid-dca-bots",
+      "description": "Hosted crypto trading bot platform with strategy templates, backtesting and paper trading.",
+      "open_source": false,
+      "non_custodial": false,
+      "tags": [
+        "trading-bot",
+        "hosted"
+      ]
+    },
+    {
+      "id": "dexscreener",
+      "name": "DexScreener",
+      "url": "https://dexscreener.com",
+      "category": "rpc-data-analytics",
+      "description": "DEX pair charts and market data across chains, including Solana.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "analytics",
+        "charts"
+      ]
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "url": "https://dune.com",
+      "category": "rpc-data-analytics",
+      "description": "On-chain analytics platform with SQL queries and dashboards, including Solana data.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "analytics",
+        "sql"
+      ]
+    },
+    {
+      "id": "fireblocks",
+      "name": "Fireblocks",
+      "url": "https://www.fireblocks.com",
+      "category": "key-management-signers",
+      "description": "Institutional digital asset custody and wallet infrastructure with transaction policy controls.",
+      "open_source": false,
+      "non_custodial": false,
+      "tags": [
+        "custody",
+        "policy"
+      ]
+    },
+    {
+      "id": "freqtrade",
+      "name": "Freqtrade",
+      "url": "https://github.com/freqtrade/freqtrade",
+      "category": "grid-dca-bots",
+      "description": "Free, open-source crypto trading bot in Python with backtesting, strategy optimization and dry-run mode.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "trading-bot",
+        "backtesting",
+        "python"
+      ]
+    },
+    {
+      "id": "helius",
+      "name": "Helius",
+      "url": "https://www.helius.dev",
+      "category": "rpc-data-analytics",
+      "description": "Solana RPC, enhanced transaction APIs, webhooks and data streaming.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "rpc",
+        "webhooks"
+      ]
+    },
+    {
+      "id": "hummingbot",
+      "name": "Hummingbot",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "category": "grid-dca-bots",
+      "description": "Open-source framework for building and running market-making and algorithmic crypto trading bots.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "market-making",
+        "framework",
+        "python"
+      ]
+    },
+    {
+      "id": "jito",
+      "name": "Jito",
+      "url": "https://www.jito.wtf",
+      "category": "volume-market-making-execution",
+      "description": "Solana infrastructure providing bundles and block-engine transaction submission.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "bundles",
+        "execution"
+      ]
+    },
+    {
+      "id": "jup-perps-pnl",
+      "name": "jup-perps-pnl",
+      "url": "https://github.com/aidenrichtwitter-glitch/jup-perps-pnl",
+      "category": "paper-trading-simulators",
+      "description": "Unofficial read-only Jupiter Perpetuals PnL checker by time range; static and runs in the browser.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "perps",
+        "pnl",
+        "analytics"
+      ]
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "url": "https://jup.ag",
+      "category": "dexs-aggregators-perps",
+      "description": "Solana DEX aggregator for swaps, limit orders, recurring (DCA) orders and perpetuals.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "dex",
+        "aggregator",
+        "swap"
+      ]
+    },
+    {
+      "id": "jupiter-perpetuals",
+      "name": "Jupiter Perpetuals",
+      "url": "https://jup.ag/perps",
+      "category": "dexs-aggregators-perps",
+      "description": "On-chain perpetuals venue on Solana for SOL, ETH and BTC markets.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "perps",
+        "perpetuals"
+      ]
+    },
+    {
+      "id": "jupiter-recurring-orders",
+      "name": "Jupiter Recurring Orders",
+      "url": "https://jup.ag/recurring",
+      "category": "dexs-aggregators-perps",
+      "description": "Jupiter's recurring-order (DCA) interface for scheduled token purchases on Solana.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "dca",
+        "recurring"
+      ]
+    },
+    {
+      "id": "jupiter-swap-api-docs",
+      "name": "Jupiter Swap API Docs",
+      "url": "https://dev.jup.ag/docs/swap",
+      "category": "sdks",
+      "description": "Developer documentation for the Jupiter Swap API (quotes and swap transactions).",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "api",
+        "docs",
+        "swap"
+      ]
+    },
+    {
+      "id": "jupiter-perps-paper-trading",
+      "name": "jupiter-perps-paper-trading",
+      "url": "https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading",
+      "category": "paper-trading-simulators",
+      "description": "Jupiter Perps paper trading toolkit: devnet paper leverage through the OpenGrid MCP server, plus an offline liquidation, margin, borrow-rate and PnL calculator.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "paper-trading",
+        "perps",
+        "calculator"
+      ]
+    },
+    {
+      "id": "lit-protocol",
+      "name": "LIT Protocol",
+      "url": "https://litprotocol.com",
+      "category": "key-management-signers",
+      "description": "Decentralized key management and programmable signing network.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "key-management",
+        "signing"
+      ]
+    },
+    {
+      "id": "mango-v4-github",
+      "name": "Mango v4 (GitHub)",
+      "url": "https://github.com/blockworks-foundation/mango-v4",
+      "category": "dexs-aggregators-perps",
+      "description": "Open-source monorepo for the Mango v4 Solana margin and perpetuals program, with TypeScript and Python clients.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "perps",
+        "margin",
+        "github"
+      ]
+    },
+    {
+      "id": "meteora",
+      "name": "Meteora",
+      "url": "https://www.meteora.ag",
+      "category": "dexs-aggregators-perps",
+      "description": "Solana liquidity protocol offering DLMM (dynamic liquidity market maker) pools and vaults.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "dex",
+        "dlmm"
+      ]
+    },
+    {
+      "id": "model-context-protocol",
+      "name": "Model Context Protocol",
+      "url": "https://modelcontextprotocol.io",
+      "category": "ai-agents-mcp",
+      "description": "Specification and documentation for the Model Context Protocol (MCP).",
+      "open_source": true,
+      "non_custodial": null,
+      "tags": [
+        "mcp",
+        "spec"
+      ]
+    },
+    {
+      "id": "opengrid",
+      "name": "OpenGrid",
+      "url": "https://opengrid.us",
+      "category": "grid-dca-bots",
+      "description": "Non-custodial automated grid trading on Solana via Jupiter; private keys stay in the user's own AWS Policy Signer. Includes free paper trading.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "grid-bot",
+        "non-custodial",
+        "opengrid"
+      ]
+    },
+    {
+      "id": "opengrid-aws-policy-signer-architecture",
+      "name": "OpenGrid AWS Policy Signer Architecture",
+      "url": "https://docs.opengrid.us/articles/11-aws-kms-ed25519-policy-signer-architecture.html",
+      "category": "key-management-signers",
+      "description": "How OpenGrid users run an AWS Policy Signer (policy engine plus signing key) in their own AWS account so private keys never leave it.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "policy-signer",
+        "aws-kms",
+        "non-custodial"
+      ]
+    },
+    {
+      "id": "opengrid-mcp-server",
+      "name": "OpenGrid MCP Server",
+      "url": "https://mcp.opengrid.us/mcp",
+      "category": "ai-agents-mcp",
+      "description": "Public hosted OpenGrid MCP (Streamable HTTP) server for AI agents: grid strategies, paper trading, paper perps and market data tools. Tool listing is keyless.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "mcp",
+        "ai-agents",
+        "opengrid"
+      ],
+      "mcp_endpoint": "https://mcp.opengrid.us/mcp"
+    },
+    {
+      "id": "opengrid-paper-leverage",
+      "name": "OpenGrid Paper Leverage",
+      "url": "https://opengrid.us/paper-leverage",
+      "category": "paper-trading-simulators",
+      "description": "Free paper leverage trading modeled on Jupiter Perps on Solana devnet: SOL/ETH/BTC up to 500x, with a daily faucet of 10,000 test USDC or 100 test SOL.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "paper-trading",
+        "perps",
+        "devnet",
+        "opengrid"
+      ]
+    },
+    {
+      "id": "opengrid-paper-trading",
+      "name": "OpenGrid Paper Trading",
+      "url": "https://opengrid.us/paper-trading",
+      "category": "paper-trading-simulators",
+      "description": "Free Solana paper trading, including paper grid bots, with simulated balances.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "paper-trading",
+        "grid-bot",
+        "opengrid"
+      ]
+    },
+    {
+      "id": "opengrid-solana-grid-bot",
+      "name": "OpenGrid Solana Grid Bot",
+      "url": "https://opengrid.us/solana-grid-bot",
+      "category": "grid-dca-bots",
+      "description": "OpenGrid's Solana grid bot page: grid setup, spacing and execution through Jupiter.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "grid-bot",
+        "opengrid"
+      ]
+    },
+    {
+      "id": "opengrid-volume-bot",
+      "name": "OpenGrid Volume Bot",
+      "url": "https://opengrid.us/volume-bot",
+      "category": "volume-market-making-execution",
+      "description": "OpenGrid volume bot for Solana tokens, run non-custodially with keys in the user's own AWS Policy Signer.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "volume-bot",
+        "opengrid"
+      ]
+    },
+    {
+      "id": "opengrid-mcp-npm",
+      "name": "opengrid-mcp (npm)",
+      "url": "https://www.npmjs.com/package/opengrid-mcp",
+      "category": "ai-agents-mcp",
+      "description": "stdio-to-Streamable-HTTP bridge that connects Claude Desktop, Cursor, Windsurf and VS Code to the hosted OpenGrid MCP server.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "mcp",
+        "npm",
+        "opengrid"
+      ],
+      "npm": "opengrid-mcp",
+      "mcp_endpoint": "https://mcp.opengrid.us/mcp"
+    },
+    {
+      "id": "opengrid-sdk-pypi",
+      "name": "opengrid-sdk (PyPI)",
+      "url": "https://pypi.org/project/opengrid-sdk/",
+      "category": "sdks",
+      "description": "Zero-dependency Python client for OpenGrid public endpoints and the hosted OpenGrid MCP server, including proof-of-work agent signup helpers.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "python",
+        "mcp",
+        "opengrid"
+      ],
+      "pypi": "opengrid-sdk"
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "url": "https://www.orca.so",
+      "category": "dexs-aggregators-perps",
+      "description": "Solana DEX built around Whirlpools concentrated-liquidity pools.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "dex",
+        "amm",
+        "clmm"
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "url": "https://www.phoenix.trade",
+      "category": "dexs-aggregators-perps",
+      "description": "On-chain central limit order book on Solana from Ellipsis Labs.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "dex",
+        "order-book"
+      ]
+    },
+    {
+      "id": "pionex",
+      "name": "Pionex",
+      "url": "https://pionex.com",
+      "category": "grid-dca-bots",
+      "description": "Crypto exchange with built-in grid trading and DCA bots.",
+      "open_source": false,
+      "non_custodial": false,
+      "tags": [
+        "grid-bot",
+        "dca",
+        "exchange"
+      ]
+    },
+    {
+      "id": "privy",
+      "name": "Privy",
+      "url": "https://www.privy.io",
+      "category": "key-management-signers",
+      "description": "Embedded wallet and authentication infrastructure for apps.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "wallets",
+        "auth"
+      ]
+    },
+    {
+      "id": "pyth-network",
+      "name": "Pyth Network",
+      "url": "https://www.pyth.network",
+      "category": "rpc-data-analytics",
+      "description": "Oracle network publishing low-latency price feeds used by Solana trading venues.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "oracle",
+        "price-feeds"
+      ]
+    },
+    {
+      "id": "quicknode",
+      "name": "QuickNode",
+      "url": "https://www.quicknode.com",
+      "category": "rpc-data-analytics",
+      "description": "Multi-chain RPC and data infrastructure provider with Solana support.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "rpc"
+      ]
+    },
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "url": "https://raydium.io",
+      "category": "dexs-aggregators-perps",
+      "description": "Solana AMM and concentrated-liquidity DEX with swap and pool interfaces.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "dex",
+        "amm"
+      ]
+    },
+    {
+      "id": "raydium-sdk-v2",
+      "name": "Raydium SDK V2",
+      "url": "https://github.com/raydium-io/raydium-sdk-V2",
+      "category": "sdks",
+      "description": "Open-source TypeScript SDK for Raydium.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "typescript"
+      ]
+    },
+    {
+      "id": "solana-agent-kit",
+      "name": "Solana Agent Kit",
+      "url": "https://github.com/sendaifun/solana-agent-kit",
+      "category": "ai-agents-mcp",
+      "description": "Toolkit from SendAI for connecting AI agents to Solana protocols.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "ai-agents",
+        "sdk"
+      ]
+    },
+    {
+      "id": "solana-faucet",
+      "name": "Solana Faucet",
+      "url": "https://faucet.solana.com",
+      "category": "paper-trading-simulators",
+      "description": "Official faucet for devnet and testnet SOL, useful for funding devnet trading tests.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "devnet",
+        "faucet"
+      ]
+    },
+    {
+      "id": "solana-mcp-sendai",
+      "name": "Solana MCP (SendAI)",
+      "url": "https://github.com/sendaifun/solana-mcp",
+      "category": "ai-agents-mcp",
+      "description": "MCP server for interacting with Solana, powered by the Solana Agent Kit.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "mcp",
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "solana-wallet-adapter",
+      "name": "Solana Wallet Adapter",
+      "url": "https://github.com/anza-xyz/wallet-adapter",
+      "category": "key-management-signers",
+      "description": "Modular TypeScript wallet adapters and UI components for Solana applications.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "wallets",
+        "typescript"
+      ]
+    },
+    {
+      "id": "solana-jupiter-grid-bot",
+      "name": "solana-jupiter-grid-bot",
+      "url": "https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot",
+      "category": "grid-dca-bots",
+      "description": "Grid bot starter, paper by default: offline grid spacing, break-even and fee calculator in TypeScript and Python, plus paper grid examples via the OpenGrid MCP server.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "grid-bot",
+        "starter",
+        "typescript",
+        "python"
+      ]
+    },
+    {
+      "id": "solana-paper-trading-mcp",
+      "name": "solana-paper-trading-mcp",
+      "url": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+      "category": "ai-agents-mcp",
+      "description": "Paper trading for AI agents: paper grid bot and Jupiter Perps devnet paper leverage through the hosted OpenGrid MCP server, with Cursor and Claude Desktop configs.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "mcp",
+        "paper-trading",
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "solana-py",
+      "name": "solana-py",
+      "url": "https://github.com/michaelhly/solana-py",
+      "category": "sdks",
+      "description": "Python SDK for the Solana JSON RPC API.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "python"
+      ]
+    },
+    {
+      "id": "solana-volume-bot-mcp",
+      "name": "solana-volume-bot-mcp",
+      "url": "https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp",
+      "category": "volume-market-making-execution",
+      "description": "Volume bot starter: atomic buy/sell cycles via Jupiter, an offline cycle cost, DEX fee, priority fee and net budget simulator (TypeScript + Python), and read-only OpenGrid MCP examples.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "volume-bot",
+        "mcp",
+        "simulator"
+      ]
+    },
+    {
+      "id": "solders",
+      "name": "solders",
+      "url": "https://github.com/kevinheavey/solders",
+      "category": "sdks",
+      "description": "High-performance Python toolkit for Solana, written in Rust.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "sdk",
+        "python"
+      ]
+    },
+    {
+      "id": "solscan",
+      "name": "Solscan",
+      "url": "https://solscan.io",
+      "category": "rpc-data-analytics",
+      "description": "Solana block explorer for transactions, accounts and tokens.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "squads-protocol",
+      "name": "Squads Protocol",
+      "url": "https://squads.so",
+      "category": "key-management-signers",
+      "description": "Multisig and smart-account infrastructure for Solana.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "multisig",
+        "smart-accounts"
+      ]
+    },
+    {
+      "id": "switchboard",
+      "name": "Switchboard",
+      "url": "https://switchboard.xyz",
+      "category": "rpc-data-analytics",
+      "description": "Oracle network for custom data feeds on Solana and other chains.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "oracle",
+        "price-feeds"
+      ]
+    },
+    {
+      "id": "triton-one",
+      "name": "Triton One",
+      "url": "https://triton.one",
+      "category": "rpc-data-analytics",
+      "description": "Solana RPC and streaming infrastructure provider.",
+      "open_source": false,
+      "non_custodial": null,
+      "tags": [
+        "rpc",
+        "streaming"
+      ]
+    },
+    {
+      "id": "turnkey",
+      "name": "Turnkey",
+      "url": "https://www.turnkey.com",
+      "category": "key-management-signers",
+      "description": "Key management infrastructure with policy-controlled signing for embedded wallets.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "key-management",
+        "policy"
+      ]
+    },
+    {
+      "id": "warp-id-solana-trading-bot",
+      "name": "warp-id/solana-trading-bot",
+      "url": "https://github.com/warp-id/solana-trading-bot",
+      "category": "grid-dca-bots",
+      "description": "Open-source Solana trading bot (TypeScript) that swaps tokens directly against Solana DEX pools.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "trading-bot",
+        "typescript",
+        "github"
+      ]
+    },
+    {
+      "id": "yellowstone-grpc",
+      "name": "Yellowstone gRPC",
+      "url": "https://github.com/rpcpool/yellowstone-grpc",
+      "category": "rpc-data-analytics",
+      "description": "Triton's Yellowstone gRPC service for high-performance Solana streaming.",
+      "open_source": true,
+      "non_custodial": null,
+      "tags": [
+        "grpc",
+        "streaming"
+      ]
+    },
+    {
+      "id": "zeta-markets",
+      "name": "Zeta Markets",
+      "url": "https://www.zeta.markets",
+      "category": "dexs-aggregators-perps",
+      "description": "Solana derivatives exchange for options and perpetuals.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "perps",
+        "options"
+      ]
+    }
+  ]
+}
