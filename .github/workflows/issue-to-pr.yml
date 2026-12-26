@@ -1,0 +1,59 @@
+name: Submission issue to PR
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  issue-to-pr:
+    if: contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Parse issue form and add entry
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          node scripts/issue-to-entry.mjs > entry.json
+          cat entry.json
+          node scripts/add-entry.mjs --file entry.json
+          NAME=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("entry.json","utf8")).name)')
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+      - name: Validate
+        if: success()
+        run: node scripts/validate.mjs --no-urls
+      - name: Open pull request
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          NAME: ${{ steps.add.outputs.name }}
+        run: |
+          BRANCH="submission/issue-$ISSUE_NUMBER"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add catalog.json README.md llms.txt
+          git commit -m "Add $NAME (from #$ISSUE_NUMBER)"
+          git push -u origin "$BRANCH" --force
+          gh pr create --base main --head "$BRANCH" \
+            --title "Add $NAME" \
+            --body "Automated submission from #$ISSUE_NUMBER. Closes #$ISSUE_NUMBER." \
+            || gh pr edit "$BRANCH" --body "Automated submission from #$ISSUE_NUMBER. Closes #$ISSUE_NUMBER."
+      - name: Report failure on the issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "The automated submission check failed. See the workflow run for details: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID. You can fix the fields and re-apply the \`submission\` label, or open a pull request as described in CONTRIBUTING.md."
