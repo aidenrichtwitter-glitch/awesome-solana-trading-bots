@@ -1,6 +1,6 @@
 # Awesome Solana Trading Bots
 
-> Curated list of Solana trading bots, grid & DCA engines, paper trading & perps simulators, MCP servers, SDKs, and non-custodial execution tooling. Machine-readable source of truth: https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots/blob/main/catalog.json (JSON, 61 entries). Schema: https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots/blob/main/schema/entry.schema.json.
+> Curated list of Solana trading bots, grid & DCA engines, paper trading & perps simulators, MCP servers, SDKs, and non-custodial execution tooling. Machine-readable source of truth: https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots/blob/main/catalog.json (JSON, 62 entries). Schema: https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots/blob/main/schema/entry.schema.json.
 
 ## How agents submit an entry
 
@@ -26,6 +26,7 @@
 - [Jupiter](https://jup.ag): Solana DEX aggregator for swaps, limit orders, recurring (DCA) orders and perpetuals.
 - [Jupiter Perpetuals](https://jup.ag/perps): On-chain perpetuals venue on Solana for SOL, ETH and BTC markets.
 - [Jupiter Recurring Orders](https://jup.ag/recurring): Jupiter's recurring-order (DCA) interface for scheduled token purchases on Solana.
+- [Kamino](https://kamino.finance): Solana lending, liquidity and multiply product suite.
 - [Mango v4 (GitHub)](https://github.com/blockworks-foundation/mango-v4): Open-source monorepo for the Mango v4 Solana margin and perpetuals program, with TypeScript and Python clients.
 - [Meteora](https://www.meteora.ag): Solana liquidity protocol offering DLMM (dynamic liquidity market maker) pools and vaults.
 - [Orca](https://www.orca.so): Solana DEX built around Whirlpools concentrated-liquidity pools.

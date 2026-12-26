@@ -4,11 +4,11 @@
 
 This list covers the tooling developers and AI agents use to trade on Solana: venues and aggregators, automated bots, simulators for testing strategies without funds, execution infrastructure, agent protocols, client libraries, key management, and data providers. Every entry links to the project's own site or repository. Descriptions are factual and make no performance claims.
 
-**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (61 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
+**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (62 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
 
 ## Contents
 
-- [DEXs, Aggregators & Perps Venues](#dexs-aggregators--perps-venues) (9)
+- [DEXs, Aggregators & Perps Venues](#dexs-aggregators--perps-venues) (10)
 - [Automated Grid & DCA Trading Bots](#automated-grid--dca-trading-bots) (10)
 - [Paper Trading & Perps Simulators](#paper-trading--perps-simulators) (5)
 - [Volume, Market Making & Execution Tooling](#volume-market-making--execution-tooling) (3)
@@ -25,6 +25,7 @@ This list covers the tooling developers and AI agents use to trade on Solana: ve
 - [Jupiter](https://jup.ag) - Solana DEX aggregator for swaps, limit orders, recurring (DCA) orders and perpetuals. (non-custodial)
 - [Jupiter Perpetuals](https://jup.ag/perps) - On-chain perpetuals venue on Solana for SOL, ETH and BTC markets. (non-custodial)
 - [Jupiter Recurring Orders](https://jup.ag/recurring) - Jupiter's recurring-order (DCA) interface for scheduled token purchases on Solana. (non-custodial)
+- [Kamino](https://kamino.finance) - Solana lending, liquidity and multiply product suite. (non-custodial)
 - [Mango v4 (GitHub)](https://github.com/blockworks-foundation/mango-v4) - Open-source monorepo for the Mango v4 Solana margin and perpetuals program, with TypeScript and Python clients. (open source, non-custodial)
 - [Meteora](https://www.meteora.ag) - Solana liquidity protocol offering DLMM (dynamic liquidity market maker) pools and vaults. (non-custodial)
 - [Orca](https://www.orca.so) - Solana DEX built around Whirlpools concentrated-liquidity pools. (non-custodial)

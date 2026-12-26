@@ -346,6 +346,19 @@
       ]
     },
     {
+      "id": "kamino",
+      "name": "Kamino",
+      "url": "https://kamino.finance",
+      "category": "dexs-aggregators-perps",
+      "description": "Solana lending, liquidity and multiply product suite.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "lending",
+        "liquidity"
+      ]
+    },
+    {
       "id": "lit-protocol",
       "name": "LIT Protocol",
       "url": "https://litprotocol.com",
