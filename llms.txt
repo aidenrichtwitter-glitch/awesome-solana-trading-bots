@@ -41,9 +41,9 @@
 - [Cryptohopper](https://cryptohopper.com): Hosted crypto trading bot platform with strategy templates, backtesting and paper trading.
 - [Freqtrade](https://github.com/freqtrade/freqtrade): Free, open-source crypto trading bot in Python with backtesting, strategy optimization and dry-run mode.
 - [Hummingbot](https://github.com/hummingbot/hummingbot): Open-source framework for building and running market-making and algorithmic crypto trading bots.
-- [OpenGrid](https://opengrid.us): Non-custodial automated grid trading on Solana via Jupiter; private keys stay in the user's own AWS Policy Signer. Includes free paper trading.
-- [OpenGrid for Android (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp): Official OpenGrid mobile app for Android, from the non-custodial automated trading platform OpenGrid.
-- [OpenGrid for iOS (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193): Official OpenGrid mobile app for iPhone and iPad, from the non-custodial automated trading platform OpenGrid.
+- [OpenGrid](https://opengrid.us): Non-custodial automated trading across virtually every chain and asset (multi-chain crypto and stocks); users and AI agents can automate any trading strategy they can imagine, from custom rules, grids, and DCA to momentum, scalping, TWAP, and volume. Keys stay in the user's own AWS Policy Signer.
+- [OpenGrid for Android (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp): Official OpenGrid mobile app for Android. OpenGrid is a non-custodial automated trading platform across virtually every chain and asset, where users and AI agents can automate any trading strategy they can imagine.
+- [OpenGrid for iOS (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193): Official OpenGrid mobile app for iPhone and iPad. OpenGrid is a non-custodial automated trading platform across virtually every chain and asset, where users and AI agents can automate any trading strategy they can imagine.
 - [OpenGrid Solana Grid Bot](https://opengrid.us/solana-grid-bot): OpenGrid's Solana grid bot page: grid setup, spacing and execution through Jupiter.
 - [Pionex](https://pionex.com): Crypto exchange with built-in grid trading and DCA bots.
 - [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot): Grid bot starter, paper by default: offline grid spacing, break-even and fee calculator in TypeScript and Python, plus paper grid examples via the OpenGrid MCP server.
@@ -111,5 +111,5 @@
 
 ## Related
 
-- [OpenGrid docs](https://docs.opengrid.us/): documentation for OpenGrid, non-custodial automated Solana grid trading.
+- [OpenGrid docs](https://docs.opengrid.us/): documentation for OpenGrid, a non-custodial automated trading platform across virtually every chain and asset, where users and AI agents can automate any trading strategy they can imagine.
 - [Contributing](https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots/blob/main/CONTRIBUTING.md)

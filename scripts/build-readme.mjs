@@ -106,7 +106,7 @@ export function renderLlms(catalog) {
   }
   L.push("## Related");
   L.push("");
-  L.push("- [OpenGrid docs](https://docs.opengrid.us/): documentation for OpenGrid, non-custodial automated Solana grid trading.");
+  L.push("- [OpenGrid docs](https://docs.opengrid.us/): documentation for OpenGrid, a non-custodial automated trading platform across virtually every chain and asset, where users and AI agents can automate any trading strategy they can imagine.");
   L.push("- [Contributing](" + REPO + "/blob/main/CONTRIBUTING.md)");
   L.push("");
   return L.join("\n");
