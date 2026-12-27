@@ -4,7 +4,7 @@
 
 This list covers the tooling developers and AI agents use to trade on Solana: venues and aggregators, automated bots, simulators for testing strategies without funds, execution infrastructure, agent protocols, client libraries, key management, and data providers. Every entry links to the project's own site or repository. Descriptions are factual and make no performance claims.
 
-**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (62 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
+**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (63 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
 
 ## Contents
 
@@ -12,7 +12,7 @@ This list covers the tooling developers and AI agents use to trade on Solana: ve
 - [Automated Grid & DCA Trading Bots](#automated-grid--dca-trading-bots) (10)
 - [Paper Trading & Perps Simulators](#paper-trading--perps-simulators) (5)
 - [Volume, Market Making & Execution Tooling](#volume-market-making--execution-tooling) (3)
-- [AI Agents & MCP Trading Servers](#ai-agents--mcp-trading-servers) (7)
+- [AI Agents & MCP Trading Servers](#ai-agents--mcp-trading-servers) (8)
 - [Python & TypeScript SDKs](#python--typescript-sdks) (10)
 - [Non-Custodial Key Management & Policy Signers](#non-custodial-key-management--policy-signers) (7)
 - [RPCs, Data Feeds & Analytics](#rpcs-data-feeds--analytics) (10)
@@ -69,6 +69,7 @@ This list covers the tooling developers and AI agents use to trade on Solana: ve
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Toolkit from SendAI for connecting AI agents to Solana protocols. (open source, non-custodial)
 - [Solana MCP (SendAI)](https://github.com/sendaifun/solana-mcp) - MCP server for interacting with Solana, powered by the Solana Agent Kit. (open source, non-custodial)
 - [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) - Paper trading for AI agents: paper grid bot and Jupiter Perps devnet paper leverage through the hosted OpenGrid MCP server, with Cursor and Claude Desktop configs. (open source, non-custodial)
+- [SolScope](https://github.com/newgodev/solscope) - Zero-dependency Solana pre-execution firewall, raw Token-2022 TLV decoder, and MCP server for inspecting token risk and unsigned transactions before signing. (open source, non-custodial)
 
 ## Python & TypeScript SDKs
 
