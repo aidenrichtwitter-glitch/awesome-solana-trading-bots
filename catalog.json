@@ -780,6 +780,22 @@
       ]
     },
     {
+      "id": "solscope",
+      "name": "SolScope",
+      "url": "https://github.com/newgodev/solscope",
+      "category": "ai-agents-mcp",
+      "description": "Zero-dependency Solana pre-execution firewall, raw Token-2022 TLV decoder, and MCP server for inspecting token risk and unsigned transactions before signing.",
+      "open_source": true,
+      "non_custodial": true,
+      "tags": [
+        "solana",
+        "mcp",
+        "token-2022",
+        "pre-sign",
+        "security"
+      ]
+    },
+    {
       "id": "squads-protocol",
       "name": "Squads Protocol",
       "url": "https://squads.so",
