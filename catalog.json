@@ -440,6 +440,34 @@
       ]
     },
     {
+      "id": "opengrid-android-app",
+      "name": "OpenGrid for Android (Google Play)",
+      "url": "https://play.google.com/store/apps/details?id=com.opengrid.myapp",
+      "category": "grid-dca-bots",
+      "description": "Official OpenGrid mobile app for Android, from the non-custodial automated trading platform OpenGrid.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "mobile-app",
+        "android",
+        "opengrid"
+      ]
+    },
+    {
+      "id": "opengrid-ios-app",
+      "name": "OpenGrid for iOS (Apple App Store)",
+      "url": "https://apps.apple.com/us/app/open-grid-app/id6757411193",
+      "category": "grid-dca-bots",
+      "description": "Official OpenGrid mobile app for iPhone and iPad, from the non-custodial automated trading platform OpenGrid.",
+      "open_source": false,
+      "non_custodial": true,
+      "tags": [
+        "mobile-app",
+        "ios",
+        "opengrid"
+      ]
+    },
+    {
       "id": "opengrid-mcp-server",
       "name": "OpenGrid MCP Server",
       "url": "https://mcp.opengrid.us/mcp",

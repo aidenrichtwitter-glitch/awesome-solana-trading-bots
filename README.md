@@ -4,12 +4,12 @@
 
 This list covers the tooling developers and AI agents use to trade on Solana: venues and aggregators, automated bots, simulators for testing strategies without funds, execution infrastructure, agent protocols, client libraries, key management, and data providers. Every entry links to the project's own site or repository. Descriptions are factual and make no performance claims.
 
-**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (62 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
+**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (64 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
 
 ## Contents
 
 - [DEXs, Aggregators & Perps Venues](#dexs-aggregators--perps-venues) (10)
-- [Automated Grid & DCA Trading Bots](#automated-grid--dca-trading-bots) (10)
+- [Automated Grid & DCA Trading Bots](#automated-grid--dca-trading-bots) (12)
 - [Paper Trading & Perps Simulators](#paper-trading--perps-simulators) (5)
 - [Volume, Market Making & Execution Tooling](#volume-market-making--execution-tooling) (3)
 - [AI Agents & MCP Trading Servers](#ai-agents--mcp-trading-servers) (7)
@@ -41,8 +41,8 @@ This list covers the tooling developers and AI agents use to trade on Solana: ve
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Free, open-source crypto trading bot in Python with backtesting, strategy optimization and dry-run mode. (open source, non-custodial)
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source framework for building and running market-making and algorithmic crypto trading bots. (open source, non-custodial)
 - [OpenGrid](https://opengrid.us) - Non-custodial automated grid trading on Solana via Jupiter; private keys stay in the user's own AWS Policy Signer. Includes free paper trading. (non-custodial)
-- [OpenGrid for iOS (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193) - Official OpenGrid mobile app for iPhone and iPad, from the non-custodial automated trading platform OpenGrid. (non-custodial)
 - [OpenGrid for Android (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp) - Official OpenGrid mobile app for Android, from the non-custodial automated trading platform OpenGrid. (non-custodial)
+- [OpenGrid for iOS (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193) - Official OpenGrid mobile app for iPhone and iPad, from the non-custodial automated trading platform OpenGrid. (non-custodial)
 - [OpenGrid Solana Grid Bot](https://opengrid.us/solana-grid-bot) - OpenGrid's Solana grid bot page: grid setup, spacing and execution through Jupiter. (non-custodial)
 - [Pionex](https://pionex.com) - Crypto exchange with built-in grid trading and DCA bots.
 - [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) - Grid bot starter, paper by default: offline grid spacing, break-even and fee calculator in TypeScript and Python, plus paper grid examples via the OpenGrid MCP server. (open source, non-custodial)
