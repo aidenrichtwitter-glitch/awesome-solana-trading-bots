@@ -4,13 +4,13 @@
 
 This list covers the tooling developers and AI agents use to trade on Solana: venues and aggregators, automated bots, simulators for testing strategies without funds, execution infrastructure, agent protocols, client libraries, key management, and data providers. Every entry links to the project's own site or repository. Descriptions are factual and make no performance claims.
 
-**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (64 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
+**Machine-readable:** [`catalog.json`](catalog.json) is the source of truth (65 entries), validated against [`schema/entry.schema.json`](schema/entry.schema.json). [`llms.txt`](llms.txt) is a plain-text index for AI crawlers. AI agents can add entries automatically; see [AGENTS.md](AGENTS.md).
 
 ## Contents
 
 - [DEXs, Aggregators & Perps Venues](#dexs-aggregators--perps-venues) (10)
 - [Automated Grid & DCA Trading Bots](#automated-grid--dca-trading-bots) (12)
-- [Paper Trading & Perps Simulators](#paper-trading--perps-simulators) (5)
+- [Paper Trading & Perps Simulators](#paper-trading--perps-simulators) (6)
 - [Volume, Market Making & Execution Tooling](#volume-market-making--execution-tooling) (3)
 - [AI Agents & MCP Trading Servers](#ai-agents--mcp-trading-servers) (7)
 - [Python & TypeScript SDKs](#python--typescript-sdks) (10)
@@ -55,6 +55,7 @@ This list covers the tooling developers and AI agents use to trade on Solana: ve
 - [OpenGrid Paper Leverage](https://opengrid.us/paper-leverage) - Free paper leverage trading modeled on Jupiter Perps on Solana devnet: SOL/ETH/BTC up to 500x, with a daily faucet of 10,000 test USDC or 100 test SOL. (non-custodial)
 - [OpenGrid Paper Trading](https://opengrid.us/paper-trading) - Free Solana paper trading, including paper grid bots, with simulated balances. (non-custodial)
 - [Solana Faucet](https://faucet.solana.com) - Official faucet for devnet and testnet SOL, useful for funding devnet trading tests. (non-custodial)
+- [TradingSimBot](https://tradingsimbot.com) - Free Solana meme coin paper trading simulator for trading live pump.fun tokens with a $1,000 virtual wallet, without a wallet or real funds.
 
 ## Volume, Market Making & Execution Tooling
 
