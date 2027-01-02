@@ -834,6 +834,21 @@
       ]
     },
     {
+      "id": "tradingsimbot",
+      "name": "TradingSimBot",
+      "url": "https://tradingsimbot.com",
+      "category": "paper-trading-simulators",
+      "description": "Free Solana meme coin paper trading simulator for trading live pump.fun tokens with a $1,000 virtual wallet, without a wallet or real funds.",
+      "open_source": null,
+      "non_custodial": null,
+      "tags": [
+        "paper-trading",
+        "solana",
+        "meme-coins",
+        "pump-fun"
+      ]
+    },
+    {
       "id": "triton-one",
       "name": "Triton One",
       "url": "https://triton.one",
